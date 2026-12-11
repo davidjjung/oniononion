@@ -7,6 +7,7 @@ import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.*;
 import vectorwing.farmersdelight.common.item.ConsumableItem;
+import vectorwing.farmersdelight.common.item.PlaceableItem;
 import vectorwing.farmersdelight.common.registry.ModEffects;
 
 import java.util.List;
@@ -23,7 +24,7 @@ public class OOItems {
     public static final Supplier<Item> ONION_RINGS = HELPER.register("onion_rings", () ->
             new Item(new Item.Properties().food((new FoodProperties.Builder()).nutrition(2).saturationModifier(0.7F).build())));
 
-    public static final Supplier<Item> MOTLEY_GRILL_BLOCK = HELPER.register("motley_grill_block", () -> new BlockItem(
+    public static final Supplier<Item> MOTLEY_GRILL_BLOCK = HELPER.register("motley_grill_block", () -> new PlaceableItem(
             OOBlocks.MOTLEY_GRILL_BLOCK.get(), new Item.Properties().stacksTo(1).craftRemainder(Items.IRON_INGOT)));
 
     public static final Supplier<Item> MOTLEY_GRILL = HELPER.register("motley_grill", () -> new ConsumableItem(
